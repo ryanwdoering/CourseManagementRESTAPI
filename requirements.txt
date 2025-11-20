@@ -1,0 +1,9 @@
+Flask==3.0.0
+google-cloud-datastore==2.20.1
+gunicorn
+python-jose
+six
+requests
+authlib
+google-cloud-datastore
+google-cloud-storage

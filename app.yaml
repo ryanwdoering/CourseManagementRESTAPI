@@ -1,0 +1,8 @@
+runtime: python39
+entrypoint: gunicorn -b :$PORT main:app
+
+env_variables:
+  AUTH0_CLIENT_ID: "redacted"
+  AUTH0_CLIENT_SECRET: "redacted"
+  AUTH0_DOMAIN: "redacted"
+  AUTH0_AUDIENCE: "https://dev-1sn6dpv3m7spcrbn.us.auth0.com/api/v2/"
